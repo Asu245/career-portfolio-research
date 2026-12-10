@@ -35,6 +35,12 @@
     .note p{color:#fff}
     footer{border-top-color:#383838}
     .brand-mark{background:#3157d5;color:#fff}
+
+    .min-project{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:24px;align-items:center}
+    .min-project-image{overflow:hidden;border:1px solid #383838;border-radius:12px;background:#e9e9e7}
+    .min-project-image img{display:block;width:100%;height:100%;max-height:340px;object-fit:cover;object-position:center}
+    .min-project-details h3{margin-top:0}
+    @media(max-width:650px){.min-project{grid-template-columns:1fr}.min-project-image img{max-height:280px}}
   </style>
 </head>
 <body>
@@ -70,10 +76,15 @@
 </section>
 <section aria-labelledby="other-project-title">
   <div class="section-head"><h2 id="other-project-title">Another project</h2><p class="section-note">Explore a related website project.</p></div>
-  <div class="panel">
-    <h3>T-shirt Bag Checker</h3>
-    <p>A simple website project that checks whether the T-shirt is in the bag.</p>
-    <p><a class="source-link" href="https://asu245.github.io/t-shirt/" target="_blank" rel="noreferrer">Visit the T-shirt website ↗</a></p>
+  <div class="panel min-project">
+    <div class="min-project-image">
+      <img src="https://asu245.github.io/t-shirt/assets/white-shirt-photo.webp" alt="Plain white Min T-shirt on a light studio background" loading="lazy" />
+    </div>
+    <div class="min-project-details">
+      <h3>Min</h3>
+      <p>A simple website project that checks whether the T-shirt is in the bag.</p>
+      <p><a class="source-link" href="https://asu245.github.io/t-shirt/" target="_blank" rel="noreferrer">Visit the Min website ↗</a></p>
+    </div>
   </div>
 </section>
 <section aria-label="Research notes"><div class="note"><p><strong>Source and date note:</strong> The original employer links above were checked on December 5, 2026. The Chalk page requires JavaScript for its full description. The Commure page could not be confirmed in that check. The screenshots supplied on November 19 showed LinkedIn listing cards, not the full employer descriptions. Verify an employer’s application page before relying on a job as active. Posting dates and application deadlines were not stated in the source material reviewed.</p></div></section>
