@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1162" height="375" viewBox="0 0 1162 375">
+<rect width="1162" height="375" fill="#0b0d18"/>
+<g font-family="Arial, sans-serif" fill="#f4f5fb">
+<text x="7" y="16" font-size="12" font-weight="700" letter-spacing="2">STEP 1 · CURRENT WORKLOAD</text>
+<text x="7" y="69" font-size="36" font-weight="700">Hours and availability</text>
+<text x="7" y="110" font-size="15" fill="#d6d9e5">Fairness depends on time available, not everyone having the same number of assigned hours.</text>
+<rect x="1011" y="74" width="132" height="42" rx="8" fill="#20283e" stroke="#8390ad"/>
+<text x="1077" y="100" font-size="13" font-weight="700" text-anchor="middle">Reset example</text>
+</g>
+<g>
+<rect x="7" y="135" width="560" height="165" rx="15" fill="#1b2239" stroke="#414b67"/>
+<rect x="583" y="135" width="560" height="165" rx="15" fill="#1b2239" stroke="#414b67"/>
+</g>
+<g font-family="Arial, sans-serif" fill="#f4f5fb" font-weight="700">
+<text x="30" y="187" font-size="20">Member A</text><text x="543" y="187" font-size="22" text-anchor="end">8h</text>
+<text x="606" y="187" font-size="20">Member B</text><text x="1119" y="187" font-size="22" text-anchor="end">2h</text>
+</g>
+<g>
+<rect x="30" y="213" width="513" height="12" rx="6" fill="#303a55"/><rect x="30" y="213" width="513" height="12" rx="6" fill="#91a7ff"/>
+<rect x="606" y="213" width="513" height="12" rx="6" fill="#303a55"/><rect x="606" y="213" width="128" height="12" rx="6" fill="#91a7ff"/>
+</g>
+<g font-family="Arial, sans-serif" font-size="13">
+<text x="30" y="263" fill="#dbe2ff" font-weight="700">100% of available time</text>
+<text x="286" y="263" fill="#c8d0e2">Available hours for Member A</text>
+<rect x="467" y="238" width="76" height="38" rx="7" fill="#111728" stroke="#77839d"/><text x="481" y="262" fill="#fff" font-size="14">8</text>
+<text x="606" y="263" fill="#dbe2ff" font-weight="700">25% of available time</text>
+<text x="862" y="263" fill="#c8d0e2">Available hours for Member B</text>
+<rect x="1043" y="238" width="76" height="38" rx="7" fill="#111728" stroke="#77839d"/><text x="1057" y="262" fill="#fff" font-size="14">8</text>
+<text x="7" y="328" fill="#d6d9e5" font-size="13">Percentage = unfinished task hours ÷ available hours. More than 100% means more work is assigned than that person has time for.</text>
+<text x="7" y="359" fill="#d6d9e5" font-size="13">Reset clears this version’s saved plan and restores the shared four-task starter example.</text>
+</g></svg>
